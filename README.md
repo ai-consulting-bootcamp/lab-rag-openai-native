@@ -1,7 +1,5 @@
 # RAG with the training wheels off
 
-**Track:** Module 3 — RAG, LangChain, agents · **When:** Week 3, Day 3 · **Status:** Optional / Extra
-
 This repository contains everything you need for this lab.
 
 ## Files

@@ -6,6 +6,14 @@
 > request back into this repository. An AI reviewer will check your PR against `rubric.md` and
 > leave feedback directly on the PR. See `README.md` for the full workflow.
 
+## Core path
+
+1. Complete **Step 1: Setup and Document Preparation**.
+2. Complete **Step 2: Generate Embeddings**.
+3. Complete **Step 3: Implement Vector Search**.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must do the work, run the checks, and explain your own result.
+
 ## Learning Goal
 
 You will build or evaluate one RAG with OpenAI (Native Implementation) path and prove the answer is grounded in inspectable evidence.
@@ -22,6 +30,9 @@ Submit one `lab_proof.md` with the code or workflow, one query, retrieved or too
 
 ## Pseudocode
 
+<details>
+<summary>Show code for this step (text)</summary>
+
 ```text
 INPUT: source documents, tool result, or user query
 DECIDE: retrieval, tool, agent, or guardrail path
@@ -30,9 +41,14 @@ VERIFY: inspect evidence that supports the answer
 EXPLAIN: identify one grounding risk or failure mode
 ```
 
+</details>
+
 ## Prompt Discipline
 
 Use AI for review, debugging, or critique. Do not ask it to produce the final artifact or final answer.
+
+<details>
+<summary>Show code for this step (text)</summary>
 
 ```text
 Role: Retrieval or agent reviewer
@@ -42,6 +58,8 @@ Constraints: Do not produce the final answer. Identify weak grounding and missin
 Output format: three grounding risks, two trace checks, and one simplification.
 Verification: Name the evidence that ties the answer to the source.
 ```
+
+</details>
 
 ## Build
 
@@ -71,7 +89,7 @@ Do:
 2. Generate embeddings for all chunks
 3. Store embeddings with their corresponding text
 
-**Optimization tip:** For production, batch your embedding requests:
+**Optimization tip:** For production, batch your embedding requests.
 
 ---
 
@@ -86,6 +104,9 @@ Do:
 
 **Hint:** NumPy's dot product is an efficient way to compute cosine similarity if your vectors are already normalized (divide each embedding vector by its L2 norm first). Alternatively, use `numpy.linalg.norm` to normalise and then compute dot products in a single array operation.
 
+<details>
+<summary>Show code for this step (python)</summary>
+
 ```python
 import numpy as np
 
@@ -97,6 +118,8 @@ def retrieve_top_k(query_embedding, chunk_embeddings, chunks, k=3):
     ranked = sorted(zip(scores, chunks), key=lambda x: x[0], reverse=True)
     return [chunk for _, chunk in ranked[:k]]
 ```
+
+</details>
 
 **Checkpoint:** Test with a sample query. The returned chunks should be topically relevant to the question.
 
@@ -113,6 +136,9 @@ Do:
 4. Call `openai.chat.completions.create` (or the equivalent) to generate an answer
 
 **Hint:** A simple prompt structure that works well:
+
+<details>
+<summary>Show code for this step (python)</summary>
 
 ```python
 def rag_query(question, chunk_embeddings, chunks, k=3):
@@ -134,6 +160,8 @@ Answer:"""
     return response.choices[0].message.content
 ```
 
+</details>
+
 **Checkpoint:** Ask 2-3 questions about your document and verify the answers are grounded in the retrieved chunks.
 
 You can optionally add a simple Gradio or Streamlit interface to test interactively, but that is NOT required.
@@ -142,6 +170,10 @@ You can optionally add a simple Gradio or Streamlit interface to test interactiv
 
 ## Submission Guidelines
 
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
+
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
 
 ## Extension Activities (Optional)
 
@@ -196,3 +228,41 @@ Before you submit:
 
 - Add one targeted improvement: better chunking, reranking, a guardrail, a trace view, or a failure-case test.
 - Create a small demo UI with vibecoding only if it helps inspect sources and answers. Deploy only if it can run safely without exposed secrets.
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Complete one checkpoint
+
+Finish one task and record its evidence before you start the next task.
+
+### Tip 2: Open only the help for the current task
+
+If the lab contains a collapsed code block, open the block for the current step. The block is a partial template. It is not the complete solution.
+
+### Tip 3: Ask for one missing piece
+
+If you are stuck, state the task, the result you expected, the result you observed, and the smallest check you tried.
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.
