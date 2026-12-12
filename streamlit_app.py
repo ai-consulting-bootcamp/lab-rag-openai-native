@@ -64,6 +64,74 @@ st.markdown(
     }
     .hero h1 { margin: 0; font-size: 2rem; color: var(--cyber-cyan); }
     .hero p { margin: .45rem 0 0; color: var(--cyber-muted); }
+    .command-deck {
+        position: relative;
+        height: 190px;
+        margin: .8rem 0 1.5rem;
+        overflow: hidden;
+        border: 1px solid #276078;
+        background:
+            linear-gradient(90deg, transparent 49.8%, rgba(0, 240, 255, .15) 50%, transparent 50.2%),
+            linear-gradient(0deg, transparent 49.8%, rgba(0, 240, 255, .15) 50%, transparent 50.2%),
+            radial-gradient(circle at center, rgba(0, 240, 255, .11), transparent 35%),
+            #09131f;
+        clip-path: polygon(4% 0, 96% 0, 100% 18%, 100% 82%, 96% 100%, 4% 100%, 0 82%, 0 18%);
+        box-shadow: inset 0 0 30px rgba(0, 240, 255, .08), 0 0 18px rgba(0, 240, 255, .1);
+    }
+    .command-deck:before, .command-deck:after {
+        content: "";
+        position: absolute;
+        left: 7%; right: 7%; height: 1px;
+        background: linear-gradient(90deg, transparent, var(--cyber-cyan), transparent);
+        opacity: .75;
+    }
+    .command-deck:before { top: 17%; }
+    .command-deck:after { bottom: 17%; }
+    .radar {
+        position: absolute;
+        top: 50%; left: 50%;
+        width: 112px; height: 112px;
+        transform: translate(-50%, -50%);
+        border: 1px solid var(--cyber-cyan);
+        border-radius: 50%;
+        box-shadow: 0 0 18px rgba(0, 240, 255, .35), inset 0 0 18px rgba(0, 240, 255, .12);
+    }
+    .radar:before, .radar:after {
+        content: "";
+        position: absolute;
+        inset: 13px;
+        border: 1px solid rgba(0, 240, 255, .45);
+        border-radius: 50%;
+    }
+    .radar:after { inset: 31px; border-color: rgba(255, 60, 172, .65); }
+    .radar-sweep {
+        position: absolute;
+        inset: 5px;
+        border-radius: 50%;
+        background: conic-gradient(from 0deg, transparent 0deg, rgba(0, 240, 255, .42) 35deg, transparent 55deg);
+        animation: sweep 4s linear infinite;
+    }
+    .radar-core {
+        position: absolute;
+        top: 50%; left: 50%;
+        width: 9px; height: 9px;
+        transform: translate(-50%, -50%);
+        border: 2px solid var(--cyber-cyan);
+        border-radius: 50%;
+        background: var(--cyber-bg);
+        box-shadow: 0 0 14px var(--cyber-cyan);
+    }
+    .deck-label {
+        position: absolute;
+        color: var(--cyber-muted);
+        font: 10px monospace;
+        letter-spacing: .14em;
+    }
+    .deck-label.left { left: 8%; top: 31%; }
+    .deck-label.right { right: 8%; top: 31%; text-align: right; }
+    .deck-label.bottom { left: 50%; bottom: 8%; transform: translateX(-50%); color: var(--cyber-magenta); }
+    @keyframes sweep { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .radar-sweep { animation: none; } }
     .metric-card {
         padding: 1rem;
         border: 1px solid var(--cyber-border);
@@ -162,6 +230,18 @@ if not EMBEDDINGS_PATH.exists():
     st.stop()
 
 embedded_chunks = get_embedded_chunks()
+
+st.markdown(
+    """
+    <div class="command-deck" aria-hidden="true">
+        <span class="deck-label left">PRIMARY SCAN // SEMANTIC FIELD</span>
+        <span class="deck-label right">SIGNAL VECTOR // ACTIVE</span>
+        <div class="radar"><div class="radar-sweep"></div><div class="radar-core"></div></div>
+        <span class="deck-label bottom">◈ RAG CORE · TRACE CHANNEL OPEN ◈</span>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
 
 st.markdown(
     f"""
