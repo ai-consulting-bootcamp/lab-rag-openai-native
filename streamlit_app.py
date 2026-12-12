@@ -75,6 +75,32 @@ st.markdown(
     }
     .metric-label { color: var(--cyber-muted); font: .75rem monospace; text-transform: uppercase; }
     .metric-value { color: var(--cyber-cyan); font: 1.35rem monospace; font-weight: 700; }
+    .hud-strip {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: .7rem;
+        margin: .8rem 0 1.5rem;
+    }
+    .hud-cell {
+        padding: .75rem .9rem;
+        border: 1px solid var(--cyber-border);
+        background: rgba(13, 20, 32, .78);
+        position: relative;
+    }
+    .hud-cell:before { content: "◈"; color: var(--cyber-magenta); margin-right: .45rem; }
+    .hud-label { color: var(--cyber-muted); font: .68rem monospace; letter-spacing: .12em; }
+    .hud-value { color: var(--cyber-cyan); font: .95rem monospace; display: block; margin-top: .25rem; }
+    .signal-track {
+        height: 6px;
+        margin-top: .65rem;
+        background: #162536;
+        border: 1px solid #24465c;
+    }
+    .signal-fill {
+        height: 100%;
+        background: linear-gradient(90deg, var(--cyber-magenta), var(--cyber-cyan));
+        box-shadow: 0 0 9px var(--cyber-cyan);
+    }
     .evidence-card {
         padding: 1rem 1.1rem;
         border: 1px solid var(--cyber-border);
@@ -137,6 +163,22 @@ if not EMBEDDINGS_PATH.exists():
 
 embedded_chunks = get_embedded_chunks()
 
+st.markdown(
+    f"""
+    <div class="hud-strip">
+        <div class="hud-cell"><span class="hud-label">CORE STATUS</span>
+            <span class="hud-value">● ONLINE</span></div>
+        <div class="hud-cell"><span class="hud-label">SOURCE NODES</span>
+            <span class="hud-value">01 DOCUMENT</span></div>
+        <div class="hud-cell"><span class="hud-label">VECTOR MEMORY</span>
+            <span class="hud-value">{len(embedded_chunks)} CHUNKS</span></div>
+        <div class="hud-cell"><span class="hud-label">EMBEDDING MODEL</span>
+            <span class="hud-value">1536-D VECTOR</span></div>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
+
 with st.sidebar:
     st.header("Workspace")
     st.success("RAG pipeline ready")
@@ -186,6 +228,7 @@ if ask and question.strip():
     st.caption("The passages below are the source material supplied to the language model.")
     for rank, item in enumerate(evidence, start=1):
         score = item["similarity"]
+        signal_width = max(0, min(100, int(score * 100)))
         if score >= 0.75:
             color = "#198754"
             strength = "Strong match"
@@ -201,6 +244,8 @@ if ask and question.strip():
             f'<div class="evidence-meta"><b>#{rank}</b> · Page {item["page"]} · '
             f'<span style="color:{color}"><b>{strength}</b></span> · '
             f'Similarity {score:.4f}</div>'
+            f'<div class="signal-track"><div class="signal-fill" '
+            f'style="width:{signal_width}%"></div></div>'
             f'{html.escape(item["text"][:1200])}</div>',
             unsafe_allow_html=True,
         )
