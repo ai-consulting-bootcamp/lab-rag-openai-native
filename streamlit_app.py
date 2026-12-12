@@ -20,34 +20,96 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-    .block-container { padding-top: 2rem; padding-bottom: 3rem; }
+    :root {
+        --cyber-bg: #070b12;
+        --cyber-panel: #0d1420;
+        --cyber-border: #193247;
+        --cyber-cyan: #00f0ff;
+        --cyber-magenta: #ff3cac;
+        --cyber-text: #d7f9ff;
+        --cyber-muted: #7ea6b8;
+    }
+    .stApp {
+        background:
+            linear-gradient(rgba(0, 240, 255, .025) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(0, 240, 255, .025) 1px, transparent 1px),
+            var(--cyber-bg);
+        background-size: 32px 32px;
+        color: var(--cyber-text);
+    }
+    .block-container { padding-top: 2rem; padding-bottom: 3rem; max-width: 1400px; }
+    [data-testid="stSidebar"] { background: #080f18; border-right: 1px solid var(--cyber-border); }
+    [data-testid="stSidebar"] * { color: var(--cyber-text); }
+    h1, h2, h3, label, .stCaption { letter-spacing: .04em; }
+    h1, h2, h3 { color: var(--cyber-cyan); text-shadow: 0 0 14px rgba(0, 240, 255, .35); }
+    p, span, label { color: var(--cyber-text); }
     .hero {
-        padding: 1.5rem 1.75rem;
-        border-radius: 16px;
-        background: linear-gradient(135deg, #102a43 0%, #1f4e79 100%);
-        color: white;
+        position: relative;
+        overflow: hidden;
+        padding: 1.6rem 1.8rem;
+        border: 1px solid var(--cyber-cyan);
+        border-radius: 4px;
+        background: linear-gradient(120deg, rgba(0, 240, 255, .11), rgba(255, 60, 172, .08));
+        box-shadow: 0 0 24px rgba(0, 240, 255, .12), inset 0 0 30px rgba(0, 240, 255, .04);
         margin-bottom: 1.25rem;
     }
-    .hero h1 { margin: 0; font-size: 2rem; }
-    .hero p { margin: .45rem 0 0; color: #d9eaf7; }
+    .hero:after {
+        content: "SYSTEM // RAG-NODE // ONLINE";
+        position: absolute;
+        right: 1.5rem;
+        bottom: .8rem;
+        color: var(--cyber-magenta);
+        font: 10px monospace;
+        letter-spacing: .15em;
+    }
+    .hero h1 { margin: 0; font-size: 2rem; color: var(--cyber-cyan); }
+    .hero p { margin: .45rem 0 0; color: var(--cyber-muted); }
     .metric-card {
         padding: 1rem;
-        border: 1px solid #d9e2ec;
-        border-radius: 12px;
-        background: #f8fafc;
+        border: 1px solid var(--cyber-border);
+        border-left: 3px solid var(--cyber-magenta);
+        border-radius: 3px;
+        background: var(--cyber-panel);
         min-height: 90px;
+        box-shadow: 0 0 14px rgba(255, 60, 172, .08);
     }
-    .metric-label { color: #627d98; font-size: .8rem; text-transform: uppercase; }
-    .metric-value { color: #102a43; font-size: 1.35rem; font-weight: 700; }
+    .metric-label { color: var(--cyber-muted); font: .75rem monospace; text-transform: uppercase; }
+    .metric-value { color: var(--cyber-cyan); font: 1.35rem monospace; font-weight: 700; }
     .evidence-card {
         padding: 1rem 1.1rem;
-        border: 1px solid #d9e2ec;
-        border-left: 5px solid #2f80ed;
-        border-radius: 10px;
+        border: 1px solid var(--cyber-border);
+        border-left: 4px solid var(--cyber-cyan);
+        border-radius: 3px;
         margin: .6rem 0;
-        background: white;
+        background: rgba(13, 20, 32, .92);
+        color: var(--cyber-text);
+        font-family: monospace;
+        line-height: 1.55;
+        box-shadow: 0 0 12px rgba(0, 240, 255, .06);
     }
-    .evidence-meta { color: #486581; font-size: .85rem; margin-bottom: .45rem; }
+    .evidence-meta { color: var(--cyber-muted); font-size: .8rem; margin-bottom: .45rem; }
+    .stTextArea textarea, .stTextInput input {
+        background: #080f18 !important;
+        color: var(--cyber-cyan) !important;
+        border: 1px solid var(--cyber-border) !important;
+        border-radius: 3px !important;
+        font-family: monospace !important;
+    }
+    .stButton button[kind="primary"] {
+        background: transparent;
+        color: var(--cyber-cyan);
+        border: 1px solid var(--cyber-cyan);
+        border-radius: 3px;
+        box-shadow: 0 0 12px rgba(0, 240, 255, .2);
+        font-family: monospace;
+        letter-spacing: .04em;
+    }
+    .stButton button[kind="primary"]:hover {
+        color: #071018;
+        background: var(--cyber-cyan);
+        box-shadow: 0 0 22px rgba(0, 240, 255, .55);
+    }
+    code, .stCode { color: var(--cyber-magenta) !important; }
     </style>
     """,
     unsafe_allow_html=True,
