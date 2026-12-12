@@ -1,0 +1,64 @@
+Aantal chunks: 25
+Eerste chunk: {'text': 'ETHICS GUIDELINES FOR TRUSTWORTHY Al\n\nA Framework by the Independent High-Level Expert Group\non Artificial Intelligence (AI HLEG)\n\nA vision where Al is not an end in itself, but a means to increase human flourishing.\nA NotebookLM', 'page': 1, 'chunk_on_page': 1}
+Aantal chunks: 25
+Eerste chunk: {'text': 'ETHICS GUIDELINES FOR TRUSTWORTHY Al\n\nA Framework by the Independent High-Level Expert Group\non Artificial Intelligence (AI HLEG)\n\nA vision where Al is not an end in itself, but a means to increase human flourishing.\nA NotebookLM', 'page': 1, 'chunk_on_page': 1}
+Aantal chunks: 25
+Eerste chunk: {'text': 'ETHICS GUIDELINES FOR TRUSTWORTHY Al\n\nA Framework by the Independent High-Level Expert Group\non Artificial Intelligence (AI HLEG)\n\nA vision where Al is not an end in itself, but a means to increase human flourishing.\nA NotebookLM', 'page': 1, 'chunk_on_page': 1, 'id': 'pdf-p1-c1', 'source': 'Trustworthy_AI_Framework.pdf'}
+Teksten klaar voor embeddings: 25
+Eerste tekst: ETHICS GUIDELINES FOR TRUSTWORTHY Al
+
+A Framework by the Independent High-Level Expert Group
+on Arti
+Bestaande embeddings geladen.
+Vorm: (25, 1536)
+
+Vraag: What are the three components of trustworthy AI?
+
+[pdf-p2-c1] Pagina 2 ù score 0.6803
+Trust is the Prerequisite for Al Adoption
+Three Components of Trustworthy Al
+
+Scope of these
+
+1. Lawful Al 2. Ethical Al 3. Robust Al
+
+Complying with all Ensuring adherence to Operating safely from a
+applicable laws and ethical principles and technical and social
+regulations. values. perspective.
+
+Trustworthy AI is the bedrock of societal acceptance and economic uptake.
+It must exist throughout the systemÆs entire life cycle.
+
+A NotebookLM
+
+[pdf-p1-c1] Pagina 1 ù score 0.5920
+ETHICS GUIDELINES FOR TRUSTWORTHY Al
+
+A Framework by the Independent High-Level Expert Group
+on Artificial Intelligence (AI HLEG)
+
+A vision where Al is not an end in itself, but a means to increase human flourishing.
+A NotebookLM
+
+[pdf-p14-c1] Pagina 14 ù score 0.5743
+A Vision for ôTrustworthy Al for Europeö
+
+The Competitive Advantage:
+Trust enables innovation. It allows citizens to reap the benefits of AI without fear.
+
+The Path Forward:
+1.Promote a human-centric approach.
+2.Engage in the piloting process.
+3. Foster a culture where ethics and robustness work in harmony.
+
+Trust is the bedrock of societies, communities, economies, and sustainable development.
+A
+
+NotebookLM
+
+--- ANSWER ---
+The three components are **lawful AI**, **ethical AI**, and **robust AI**. [pdf-p2-c1]
+
+--- SOURCE CHECK ---
+PASS: de herkende bron-ID's staan in de opgehaalde context.
+Menselijke controle nodig: ondersteunt elke bron de bijbehorende claim?

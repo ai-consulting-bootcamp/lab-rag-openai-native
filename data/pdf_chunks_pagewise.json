@@ -1,0 +1,127 @@
+[
+  {
+    "text": "ETHICS GUIDELINES FOR TRUSTWORTHY Al\n\nA Framework by the Independent High-Level Expert Group\non Artificial Intelligence (AI HLEG)\n\nA vision where Al is not an end in itself, but a means to increase human flourishing.\nA NotebookLM",
+    "page": 1,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "Trust is the Prerequisite for Al Adoption\nThree Components of Trustworthy Al\n\nScope of these\n\n1. Lawful Al 2. Ethical Al 3. Robust Al\n\nComplying with all Ensuring adherence to Operating safely from a\napplicable laws and ethical principles and technical and social\nregulations. values. perspective.\n\nTrustworthy AI is the bedrock of societal acceptance and economic uptake.\nIt must exist throughout the system’s entire life cycle.\n\nA NotebookLM",
+    "page": 2,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "Fundamental Rights as the Moral Compass\n\nThe framework is rooted in the EU Charter of Fundamental Rights.\nWe do not start with code; we start with human dignity.\n\nAccess to public services must not T4 Before writing\n\nbe hampered by automation.\n\nalgorithms, we\nEquality and Solidarity ABO atiaie can must recognize\nthe rights they\nAl must not undermine democratic imp act. 99\n\nDemocracy and Rule of Law processes or human deliberation.",
+    "page": 3,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "ae Protection from unjustified\nFreedom of the Individual surveillance; right to private life.\n\nBee Treat humans as moral\nRespect for Human Dignity subjects, not data points.\n\nAi NotebookLM",
+    "page": 3,
+    "chunk_on_page": 2
+  },
+  {
+    "text": "Translating Rights into Four Ethical Principles",
+    "page": 4,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "aN Critical Insight:\nTensions\n: There are no fixed\nRespect for Human Autonomy Prevention of Harm solutions for\nconflicts between\nAl should augment and empower human Systems must be technically robust, na\nine principles (e.g.,\ncognitive skills, not subordinate, safe, secure, and protect physical and Predictive Policing\nmanipulate, or deceive humans. mental integrity. may pit Harm\nPrevention against\nAutonomy).\nTrade-offs must be\naddressed via\nFairness Explicability reasoned,",
+    "page": 4,
+    "chunk_on_page": 2
+  },
+  {
+    "text": "addressed via\nFairness Explicability reasoned,\nEnsuring equal distribution of benefits; Processes need to be transparent and evidence-based\navoiding unfair bias and discrimination decisions explainable to those directly reflection.",
+    "page": 4,
+    "chunk_on_page": 3
+  },
+  {
+    "text": "(substantive & procedural). and indirectly affected.\n\nA NotebookLM",
+    "page": 4,
+    "chunk_on_page": 4
+  },
+  {
+    "text": "From Principles to Practice: The 7 Requirements\n\nHuman\nagency and\noversight\n\nTechnical\nrobustness\nand safety\n\nTo be continuously\nevaluated and\naddressed\nthroughout the Al\nsystem's life cycle\n\nMPs,\n7\nwellbeing ae\nDiversity, non-\ndiscrimination\nand fairness\n\nAll requirements are of equal importance, though context determines how they are applied.\n\n®il NotebookLM",
+    "page": 5,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "Ensuring Human Control and System Resilience\n\n1. Human Agency and Oversight\n\n©\n\n—\n\nUsers must have tools to comprehend AI\ninteraction.\n\nGovernance Models:\n\n¢ HITL (Human-in-the-loop): Intervention in every\ndecision cycle.\n\n¢ HOTL (Human-on-the-loop): Intervention during\ndesign and monitoring.\n\ne HIC (Human-in-command): Oversight of overall\nactivity and ability to decide when to use the\nsystem.\n\n2. Technical Robustness and Safety\n\nea\n\nSystems must be resilient to attack and fail safely.",
+    "page": 6,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "Key Elements:\n¢ Resilience: Protection against data poisoning\nand model leakage.\n¢ Fallback Plans: Switching from statistical to\nrule-based procedures if the system fails.\ne Accuracy & Reliability: Reproducible results\nacross a range of inputs.\n\nAi NotebookLM",
+    "page": 6,
+    "chunk_on_page": 2
+  },
+  {
+    "text": "Protecting Data and Illuminating the Black Box\n\nInput Output\nThe AlLifecycle | =)\n6\n3. Privacy and Data Governance 4. Transparency\n\n¢ Data Integrity: Avoiding ‘poisoned’ or ¢ Traceability: Documenting data sets and\n\nmalicious training data. algorithms for auditability.\n¢ Privacy: Protection of inputs and inferred ¢ Explainability (XAI): Explaining technical",
+    "page": 7,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "outputs (e.g., preferences). processes and human decisions.\n¢ Access: Strict protocols on who accesses ¢ Communication: Humans have the right to\n\ndata and when. know they are interacting with an AI.\n\nAi NotebookLM",
+    "page": 7,
+    "chunk_on_page": 2
+  },
+  {
+    "text": "Designing for Diversity and Fairness\n\nAvoidance of Unfair ¢; N i\n\"e4 Eb\n\nAccessibility:\nBias: Correcting\nRequirement 5\n\nFollowing “Universal\nDesign” principles to\nensure access for\npersons with\ndisabilities.\n\nhistorical bias in\ndata sets and\n\n“inadvertent” » 4\nprejudice in\n\nalgorithms.\n\nStakeholder Participation: Consulting those directly or\nindirectly affected throughout the life cycle.",
+    "page": 8,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "Key Insight: Diversity in design teams—across gender, culture, and age—is a technical necessity for objectivity.\n\n®il NotebookLM",
+    "page": 8,
+    "chunk_on_page": 2
+  },
+  {
+    "text": "Broader Impact and Organizational\nAccountability\n\n6. Societal and Environmental Well-being\n\ne Environment: Assessing resource usage and energy consumption during training.\n¢ Society: Monitoring impact on democracy, elections, and social skills.\n\n7. Accountability\n\n¢ Auditability: Enabling assessment of algorithms, data, and design processes.\ne Whistleblowing: Protection for NGOs and individuals reporting concerns.\n\ne Redress: Mechanisms for compensation when adverse impact occurs.",
+    "page": 9,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "Ai NotebookLM",
+    "page": 9,
+    "chunk_on_page": 2
+  },
+  {
+    "text": "Methods for Implementation\n\nTechnical Methods Non-Technical Methods\n\ne Architectures for Trust: \"White\nlist\" rules and \"Black list\"\nrestrictions.\n\n¢ Regulation & Standardization:\nAdherence to ISO/IEEE standards.\n\n¢ Governance Frameworks: Ethics\ne X-by-Design: Integrating Ethics panels and officers.\n\nand Security into the code base.\n\ne Education: Fostering an \"ethical\ne Testing & Red Teaming: mind-set\" through training.\nE Deliberately attempting to \"break\"\n\nthe system.\n\nA NotebookLM",
+    "page": 10,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "The Assessment List: A Tool for Continuous Evaluation\n\nThe Pilot Phase: A practical tool to\noperationalize the 7 requirements. Kane Analysis\nGuidance:\n\n- Tailored Approach: Adapt the list to\nthe specific use case.\n\n- Not a Checklist: A process of\ncontinuous identification, not just\nbox-ticking.\n\nAction:\nLog results, involve stakeholders, Development ems Re-design\nand document ‘unknowns’.\n\nAi NotebookLM\n\nEvaluation &\n\nJustification",
+    "page": 11,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "Governance Structure for Trustworthy Al\n\nManagement & Board\nStrategy, Escalation, Approval.\n\nCompliance / Legal\n\nMonitoring, Policy Updates,\nValues Alignment.\n\nQuality Assurance\nChecks results, Escalates issues.\n\nProduct Development HR Procurement\nExecution, Logging results. Diversity, Training. Third-party standards checks.\n\nAi NotebookLM",
+    "page": 12,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "Balancing Opportunities\n\nwith Critical Concerns\n\nOpportunities\n© Healthcare: Earlier detection, Critical Concerns\n\npersonalized treatment.\n\n© Climate Action: Smart grids, Identification: Mass surveillance\nsustainable infrastructure. and biometric tracking.\n\n©) Education: Personalized Covert Al: Humans interacting with\nlearning to fight inequality. machines they believe are human.\n\nCitizen Scoring: Normative scoring\nof “moral personality”.",
+    "page": 13,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "Lethal Autonomous Weapons (LAWS):\nLack of human control in combat.\n\nAN NotebookLM",
+    "page": 13,
+    "chunk_on_page": 2
+  },
+  {
+    "text": "A Vision for “Trustworthy Al for Europe”\n\nThe Competitive Advantage:\nTrust enables innovation. It allows citizens to reap the benefits of AI without fear.\n\nThe Path Forward:\n1.Promote a human-centric approach.\n2.Engage in the piloting process.\n3. Foster a culture where ethics and robustness work in harmony.\n\nTrust is the bedrock of societies, communities, economies, and sustainable development.\nA\n\nNotebookLM",
+    "page": 14,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "Key Definitions & Glossary\n\nAl System:\n\nSoftware (and possibly hardware)\ndesigned by humans that acts in the\nphysical or digital dimension by\nperceiving, interpreting, reasoning, and\ndeciding.\n\nHuman-Centric Al:\n\nAn approach ensuring human values are\ncentral to development, rooted in\nrespect for human dignity and\nfundamental rights.\n\nRobustness:\n\nThe ability of a system to operate safely and\nreliably, handling errors or attacks without\ncausing unintentional harm.\n\nAuditability:",
+    "page": 15,
+    "chunk_on_page": 1
+  },
+  {
+    "text": "Auditability:\n\nThe ability to assess algorithms, data, and\ndesign processes (does not necessarily\nimply open-sourcing IP).\n\nVulnerable Groups: Persons sharing\n\ncharacteristics of vulnerability (e.g., age,\ndisability, minority status) or subject to\npower asymmetry.\n\nAi NotebookLM",
+    "page": 15,
+    "chunk_on_page": 2
+  }
+]
