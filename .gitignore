@@ -1,0 +1,8 @@
+.env
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Course-provided source files kept out of the repo
+Resources/

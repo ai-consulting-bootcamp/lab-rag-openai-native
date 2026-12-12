@@ -1,0 +1,86 @@
+[
+  {
+    "question": "What are the three components of trustworthy AI?",
+    "retrieved": [
+      {
+        "id": "slide-2",
+        "score": 0.7675827239450999,
+        "text": "Trust is the Prerequisite for AI Adoption\n\nThree Components of Trustworthy AI\n\nScope of these Guidelines\n\n1. Lawful AI\n\nComplying with all applicable laws and regulations.\n\n2. Ethical AI\n\nEnsuring adherence to ethical principles and values.\n\n3. Robust AI\n\nOperating safely from a technical and social perspective.\n\nTrustworthy AI is the bedrock of societal acceptance and economic uptake. It must exist throughout the system’s entire life cycle."
+      },
+      {
+        "id": "slide-12",
+        "score": 0.6311553751727654,
+        "text": "Governance Structure for Trustworthy AI\n\nManagement & Board\nStrategy, Escalation, Approval.\n\nCompliance / Legal\nMonitoring, Policy Updates,\nValues Alignment.\n\nQuality Assurance\nChecks results, Escalates issues.\n\nProduct Development\nExecution, Logging results.\n\nHR\nDiversity, Training.\n\nProcurement\nThird-party standards checks."
+      },
+      {
+        "id": "slide-14",
+        "score": 0.6238741464182319,
+        "text": "A Vision for “Trustworthy AI for Europe”\n\nThe Competitive Advantage:\n\nTrust enables innovation. It allows citizens to reap the benefits of AI without fear.\n\nThe Path Forward:\n\n1. Promote a human-centric approach.\n2. Engage in the piloting process.\n3. Foster a culture where ethics and robustness work in harmony.\n\nTrust is the bedrock of societies, communities, economies, and sustainable development."
+      }
+    ],
+    "answer": "The three components of trustworthy AI are: \n\n1. Lawful AI - Complying with all applicable laws and regulations.\n2. Ethical AI - Ensuring adherence to ethical principles and values.\n3. Robust AI - Operating safely from a technical and social perspective. \n\n[slide-2]"
+  },
+  {
+    "question": "What should happen if an AI system stops working properly?",
+    "retrieved": [
+      {
+        "id": "slide-6",
+        "score": 0.5284606425846075,
+        "text": "Ensuring Human Control and System Resilience\n\n1. Human Agency and Oversight\n\nUsers must have tools to comprehend AI interaction.\n\nGovernance Models:\n• HITL (Human-in-the-loop): Intervention in every decision cycle.\n• HOTL (Human-on-the-loop): Intervention during design and monitoring.\n• HIC (Human-in-command): Oversight of overall activity and ability to decide when to use the system.\n\n2. Technical Robustness and Safety\n\nSystems must be resilient to attack and fail safely.\n\nKey Elements:\n• Resilience: Protection against data poisoning and model leakage.\n• Fallback Plans: Switching from statistical to rule-based procedures if the system fails.\n• Accuracy & Reliability: Reproducible results across a range of inputs."
+      },
+      {
+        "id": "slide-7",
+        "score": 0.4493774228619248,
+        "text": "Protecting Data and Illuminating the Black Box\n\nInput\n\nThe AI Lifecycle\n\nOutput\n\n3. Privacy and Data Governance\n\n• Data Integrity: Avoiding ‘poisoned’ or malicious training data.\n• Privacy: Protection of inputs and inferred outputs (e.g., preferences).\n• Access: Strict protocols on who accesses data and when.\n\n4. Transparency\n\n• Traceability: Documenting data sets and algorithms for auditability.\n• Explainability (XAI): Explaining technical processes and human decisions.\n• Communication: Humans have the right to know they are interacting with an AI."
+      },
+      {
+        "id": "slide-15",
+        "score": 0.4413646962182896,
+        "text": "Key Definitions & Glossary\n\nAI System: Software (and possibly hardware) designed by humans that acts in the physical or digital dimension by perceiving, interpreting, reasoning, and deciding.\n\nHuman-Centric AI: An approach ensuring human values are central to development, rooted in respect for human dignity and fundamental rights.\n\nRobustness: The ability of a system to operate safely and reliably, handling errors or attacks without causing unintentional harm.\n\nAuditability: The ability to assess algorithms, data, and design processes (does not necessarily imply open-sourcing IP).\n\nVulnerable Groups: Persons sharing characteristics of vulnerability (e.g., age, disability, minority status) or subject to power asymmetry."
+      }
+    ],
+    "answer": "Fallback Plans should be implemented, which involve switching from statistical to rule-based procedures if the system fails [slide-6]."
+  },
+  {
+    "question": "What fines does the EU AI Act set for companies that break the rules?",
+    "retrieved": [
+      {
+        "id": "slide-1",
+        "score": 0.3856869688146971,
+        "text": "ETHICS GUIDELINES FOR TRUSTWORTHY AI\n\nA Framework by the Independent High-Level Expert Group\non Artificial Intelligence (AI HLEG)\n\nA vision where AI is not an end in itself, but a means to increase human flourishing.\n\nEuropean\nCommission\n\nAI"
+      },
+      {
+        "id": "slide-3",
+        "score": 0.3736499610754192,
+        "text": "Fundamental Rights as the Moral Compass\n\nThe framework is rooted in the EU Charter of Fundamental Rights. We do not start with code; we start with human dignity.\n\nCitizens’ Rights\n\nAccess to public services must not be hampered by automation.\n\nEquality and Solidarity\n\nPreventing unfair bias; protecting vulnerable groups.\n\nDemocracy and Rule of Law\n\nAI must not undermine democratic processes or human deliberation.\n\nFreedom of the Individual\n\nProtection from unjustified surveillance; right to private life.\n\nRespect for Human Dignity\n\nTreat humans as moral subjects, not data points.\n\n“Before writing algorithms, we must recognize the rights they impact.”"
+      },
+      {
+        "id": "slide-12",
+        "score": 0.35235432334606215,
+        "text": "Governance Structure for Trustworthy AI\n\nManagement & Board\nStrategy, Escalation, Approval.\n\nCompliance / Legal\nMonitoring, Policy Updates,\nValues Alignment.\n\nQuality Assurance\nChecks results, Escalates issues.\n\nProduct Development\nExecution, Logging results.\n\nHR\nDiversity, Training.\n\nProcurement\nThird-party standards checks."
+      }
+    ],
+    "answer": "I don't know."
+  },
+  {
+    "question": "What are the 7 requirements for trustworthy AI and what does each one involve?",
+    "retrieved": [
+      {
+        "id": "slide-2",
+        "score": 0.7198242433236482,
+        "text": "Trust is the Prerequisite for AI Adoption\n\nThree Components of Trustworthy AI\n\nScope of these Guidelines\n\n1. Lawful AI\n\nComplying with all applicable laws and regulations.\n\n2. Ethical AI\n\nEnsuring adherence to ethical principles and values.\n\n3. Robust AI\n\nOperating safely from a technical and social perspective.\n\nTrustworthy AI is the bedrock of societal acceptance and economic uptake. It must exist throughout the system’s entire life cycle."
+      },
+      {
+        "id": "slide-5",
+        "score": 0.7117440459170044,
+        "text": "From Principles to Practice: The 7 Requirements\n\nHuman agency and oversight\n\nTechnical robustness and safety\n\nPrivacy and data governance\n\nTransparency\n\nDiversity, non-discrimination and fairness\n\nSocietal and environmental wellbeing\n\nAccountability\n\nAccountability\n\nTo be continuously evaluated and addressed throughout the AI systems' life cycle\n\nAll requirements are of equal importance, though context determines how they are applied."
+      },
+      {
+        "id": "slide-12",
+        "score": 0.6156577835664248,
+        "text": "Governance Structure for Trustworthy AI\n\nManagement & Board\nStrategy, Escalation, Approval.\n\nCompliance / Legal\nMonitoring, Policy Updates,\nValues Alignment.\n\nQuality Assurance\nChecks results, Escalates issues.\n\nProduct Development\nExecution, Logging results.\n\nHR\nDiversity, Training.\n\nProcurement\nThird-party standards checks."
+      }
+    ],
+    "answer": "The 7 requirements for trustworthy AI are:\n\n1. **Human agency and oversight** - Involves ensuring that humans have control over AI systems and can intervene when necessary.\n2. **Technical robustness and safety** - Involves ensuring that AI systems operate safely and reliably from both technical and social perspectives.\n3. **Privacy and data governance** - Involves protecting personal data and ensuring proper data management practices.\n4. **Transparency** - Involves making AI systems understandable and their operations clear to users and stakeholders.\n5. **Diversity, non-discrimination and fairness** - Involves ensuring that AI systems are inclusive and do not perpetuate biases or discrimination.\n6. **Societal and environmental wellbeing** - Involves considering the broader impact of AI on society and the environment.\n7. **Accountability** - Involves establishing mechanisms for accountability and ensuring that AI systems are continuously evaluated throughout their life cycle. \n\nThese requirements are of equal importance, though context determines how they are applied [slide-5]."
+  }
+]
