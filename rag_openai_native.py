@@ -112,6 +112,49 @@ def retrieve_top_k(
     return results
 
 
+def rag_query(
+    question: str,
+    embedded_chunks: list[dict],
+    k: int = 3,
+    model: str = "gpt-4o-mini",
+) -> tuple[str, list[dict]]:
+    """Answer a question using only the retrieved source context."""
+    load_dotenv()
+    client = OpenAI()
+    top_chunks = retrieve_top_k(question, embedded_chunks, k=k)
+
+    context_parts = []
+    for result in top_chunks:
+        context_parts.append(
+            f"[Source: {result['source']}, page {result['page']}]\n"
+            f"{result['text']}"
+        )
+    context = "\n\n".join(context_parts)
+
+    prompt = f"""Use only the context below to answer the question.
+If the answer is not supported by the context, say \"I don't know.\"
+Cite the relevant page number(s) in your answer.
+
+Context:
+{context}
+
+Question: {question}
+Answer:"""
+
+    response = client.chat.completions.create(
+        model=model,
+        messages=[
+            {
+                "role": "system",
+                "content": "Answer only from the supplied context.",
+            },
+            {"role": "user", "content": prompt},
+        ],
+    )
+    answer = response.choices[0].message.content or "I don't know."
+    return answer, top_chunks
+
+
 if __name__ == "__main__":
     if EMBEDDINGS_PATH.exists():
         embedded_chunks = load_embeddings(EMBEDDINGS_PATH)
@@ -146,3 +189,7 @@ if __name__ == "__main__":
             f"similarity {result['similarity']:.4f}"
         )
         print(result["text"][:300].replace("\n", " "))
+
+    answer, evidence = rag_query(question, embedded_chunks, k=3)
+    print(f"\nAnswer:\n{answer}")
+    print("\nEvidence pages:", ", ".join(str(item["page"]) for item in evidence))
