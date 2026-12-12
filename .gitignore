@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+outputs/audio_segments/
+adbad.ijpn
+!data/
+data/*
+!data/pdf_chunks_pagewise.json

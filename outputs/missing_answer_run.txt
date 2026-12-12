@@ -1,0 +1,81 @@
+Aantal chunks: 25
+Eerste chunk: {'text': 'ETHICS GUIDELINES FOR TRUSTWORTHY Al\n\nA Framework by the Independent High-Level Expert Group\non Artificial Intelligence (AI HLEG)\n\nA vision where Al is not an end in itself, but a means to increase human flourishing.\nA NotebookLM', 'page': 1, 'chunk_on_page': 1}
+Aantal chunks: 25
+Eerste chunk: {'text': 'ETHICS GUIDELINES FOR TRUSTWORTHY Al\n\nA Framework by the Independent High-Level Expert Group\non Artificial Intelligence (AI HLEG)\n\nA vision where Al is not an end in itself, but a means to increase human flourishing.\nA NotebookLM', 'page': 1, 'chunk_on_page': 1}
+Aantal chunks: 25
+Eerste chunk: {'text': 'ETHICS GUIDELINES FOR TRUSTWORTHY Al\n\nA Framework by the Independent High-Level Expert Group\non Artificial Intelligence (AI HLEG)\n\nA vision where Al is not an end in itself, but a means to increase human flourishing.\nA NotebookLM', 'page': 1, 'chunk_on_page': 1, 'id': 'pdf-p1-c1', 'source': 'Trustworthy_AI_Framework.pdf'}
+Teksten klaar voor embeddings: 25
+Eerste tekst: ETHICS GUIDELINES FOR TRUSTWORTHY Al
+
+A Framework by the Independent High-Level Expert Group
+on Arti
+Bestaande embeddings geladen.
+Vorm: (25, 1536)
+
+Vraag: What is the exact budget allocated to implementing these guidelines?
+
+[pdf-p10-c1] Pagina 10 ù score 0.3250
+Methods for Implementation
+
+Technical Methods Non-Technical Methods
+
+e Architectures for Trust: "White
+list" rules and "Black list"
+restrictions.
+
+ó Regulation & Standardization:
+Adherence to ISO/IEEE standards.
+
+ó Governance Frameworks: Ethics
+e X-by-Design: Integrating Ethics panels and officers.
+
+and Security into the code base.
+
+e Education: Fostering an "ethical
+e Testing & Red Teaming: mind-set" through training.
+E Deliberately attempting to "break"
+
+the system.
+
+A NotebookLM
+
+[pdf-p5-c1] Pagina 5 ù score 0.3088
+From Principles to Practice: The 7 Requirements
+
+Human
+agency and
+oversight
+
+Technical
+robustness
+and safety
+
+To be continuously
+evaluated and
+addressed
+throughout the Al
+system's life cycle
+
+MPs,
+7
+wellbeing ae
+Diversity, non-
+discrimination
+and fairness
+
+All requirements are of equal importance, though context determines how they are applied.
+
+«il NotebookLM
+
+[pdf-p4-c3] Pagina 4 ù score 0.3004
+addressed via
+Fairness Explicability reasoned,
+Ensuring equal distribution of benefits; Processes need to be transparent and evidence-based
+avoiding unfair bias and discrimination decisions explainable to those directly reflection.
+
+--- ANSWER ---
+I don't know based on the provided sources. They describe implementation methods and requirements but do not state a budget. [pdf-p10-c1] [pdf-p5-c1]
+
+--- SOURCE CHECK ---
+PASS: de herkende bron-ID's staan in de opgehaalde context.
+Menselijke controle nodig: ondersteunt elke bron de bijbehorende claim?
