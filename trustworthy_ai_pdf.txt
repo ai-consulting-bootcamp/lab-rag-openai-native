@@ -1,0 +1,340 @@
+ETHICS GUIDELINES FOR TRUSTWORTHY Al
+
+A Framework by the Independent High-Level Expert Group
+on Artificial Intelligence (AI HLEG)
+
+A vision where Al is not an end in itself, but a means to increase human flourishing.
+Al NotebookLM
+
+Trust is the Prerequisite for Al Adoption
+Three Components of Trustworthy Al
+
+Scope of these
+
+1. Lawful Al 2. Ethical Al 3. Robust Al
+
+Complying with all Ensuring adherence to Operating safely from a
+applicable laws and ethical principles and technical and social
+regulations. values. perspective.
+
+Trustworthy AI is the bedrock of societal acceptance and economic uptake.
+It must exist throughout the system’s entire life cycle.
+
+Ai NotebookLM
+
+Fundamental Rights as the Moral Compass
+
+The framework is rooted in the EU Charter of Fundamental Rights.
+We do not start with code; we start with human dignity.
+
+Access to public services must not T4 Before writing
+
+be hampered by automation.
+
+algorithms, we
+. ne Preventing unfair bias; ;
+
+Equality and Solidarity sttastiasinaritt cients must recognize
+
+the rights they
+Al must not undermine democratic ;
+Democracy and Rule of Law processes or human deliberation. impact. 99
+A Protection from unjustified
+Freedom of the Individual surveillance; right to private life.
+
+ie, Treat humans as moral
+Respect for Human Dignity subjects, not data points.
+
+Ai NotebookLM
+
+Translating Rights into Four Ethical Principles
+
+vay Critical Insight:
+Tensions
+: There are no fixed
+Respect for Human Autonomy Prevention of Harm solutions for
+' conflicts between
+Al should augment and empower human Systems must be technically robust, principles (e.g
+cognitive skills, not subordinate, safe, secure, and protect physical and SrOdictivale alicia
+manipulate, or deceive humans. mental integrity. g
+may pit Harm
+Prevention against
+Autonomy).
+Trade-offs must be
+addressed via
+Fairness Explicability reasoned,
+Ensuring equal distribution of benefits; Processes need to be transparent and evidence-based
+avoiding unfair bias and discrimination decisions explainable to those directly reflection.
+
+(substantive & procedural). and indirectly affected.
+
+Ai NotebookLM
+
+From Principles to Practice: The 7 Requirements
+
+Human
+agency and
+oversight
+
+Technical
+robustness
+
+To be continuously
+evaluated and
+
+addressed data
+throughout the Al & governance
+system's life cycle a
+
+Ps,
+2m
+wellbeing
+Diversity, non-
+discrimination
+and fairness
+
+All requirements are of equal importance, though context determines how they are applied.
+
+Ai NotebookLM
+
+Ensuring Human Control and System Resilience
+
+1. Human Agency and Oversight
+
+<Oy
+
+—_
+
+Users must have tools to comprehend AI
+interaction.
+
+Governance Models:
+
+e HITL (Human-in-the-loop): Intervention in every
+decision cycle.
+
+¢ HOTL (Human-on-the-loop): Intervention during
+design and monitoring.
+
+e HIC (Human-in-command): Oversight of overall
+activity and ability to decide when to use the
+system.
+
+2. Technical Robustness and Safety
+
+wn
+
+Systems must be resilient to attack and fail safely.
+
+Key Elements:
+¢ Resilience: Protection against data poisoning
+and model leakage.
+e Fallback Plans: Switching from statistical to
+rule-based procedures if the system fails.
+e Accuracy & Reliability: Reproducible results
+across a range of inputs.
+
+Ai NotebookLM
+
+Protecting Data and Illuminating the Black Box
+
+Input Output
+
+The Al Lifecycle (=) a
+6
+3. Privacy and Data Governance 4. Transparency
+¢ Data Integrity: Avoiding ‘poisoned’ or ¢ Traceability: Documenting data sets and
+malicious training data. algorithms for auditability.
+¢ Privacy: Protection of inputs and inferred ¢ Explainability (XAI): Explaining technical
+outputs (e.g., preferences). processes and human decisions.
+¢ Access: Strict protocols on who accesses ¢ Communication: Humans have the right to
+data and when. know they are interacting with an AI.
+
+Ai NotebookLM
+
+Designing for scabs and Fairness
+
+Accessibility:
+Following “Universal
+Design” principles to
+ensure access for
+persons with
+disabilities.
+
+Avoidance of Unfair oS
+Bias: Correcting
+
+historical bias in
+
+data sets and
+
+“inadvertent” ~
+prejudice in
+algorithms. Yr »b)
+
+Requirement 5
+
+Stakeholder Participation: Consulting those directly or
+indirectly affected throughout the life cycle.
+
+Key Insight: Diversity in design teams—across gender, culture, and age—is a technical necessity for objectivity.
+
+Ai NotebookLM
+
+Broader Impact and Organizational
+Accountability
+
+6. Societal and Environmental Well-being
+
+e Environment: Assessing resource usage and energy consumption during training.
+e Society: Monitoring impact on democracy, elections, and social skills.
+
+7. Accountability
+
+e Auditability: Enabling assessment of algorithms, data, and design processes. |
+e Whistleblowing: Protection for NGOs and individuals reporting concerns. |
+e Redress: Mechanisms for compensation when adverse impact occurs. |
+
+Ai NotebookLM
+
+Methods for Implementation
+
+Technical Methods Non-Technical Methods
+
+e Architectures for Trust: "White
+list" rules and "Black list"
+restrictions.
+
+¢ Regulation & Standardization:
+Adherence to ISO/IEEE standards.
+
+e Governance Frameworks: Ethics
+e X-by-Design: Integrating Ethics panels and officers.
+
+and Security into the code base.
+
+e Education: Fostering an "ethical
+e Testing & Red Teaming: | mind-set" through training.
+: Deliberately attempting to "break"
+
+the system.
+
+Ai NotebookLM
+
+The Assessment List: A Tool for Continuous Evaluation
+
+The Pilot Phase: A practical tool to
+operationalize the 7 requirements. a Analysis
+Guidance:
+
+- Tailored Approach: Adapt the list to
+the specific use case.
+
+- Not a Checklist: A process of
+continuous identification, not just
+box-ticking.
+
+Action: 3
+Log results, involve stakeholders, Development CoP Re-design
+and document ‘unknowns’.
+
+Ai NotebookLM
+
+Evaluation &
+
+Justification
+
+
+Governance Structure for Trustworthy Al
+
+Management & Board
+Strategy, Escalation, Approval.
+
+Compliance / Legal
+
+Monitoring, Policy Updates,
+Values Alignment.
+
+Quality Assurance
+Checks results, Escalates issues.
+
+Product Development HR Procurement
+Execution, Logging results. Diversity, Training. Third-party standards checks.
+
+Ai NotebookLM
+
+
+Balancing Opportunities
+
+with Critical Concerns
+
+Opportunities
+©) Healthcare: Earlier detection, Critical Concerns
+
+personalized treatment.
+
+© Climate Action: Smart grids, Identification: Mass surveillance
+sustainable infrastructure. and biometric tracking.
+
+©) Education: Personalized Covert Al: Humans interacting with
+learning to fight inequality. machines they believe are human.
+
+Citizen Scoring: Normative scoring
+of “moral personality’.
+
+Lethal Autonomous Weapons (LAWS):
+Lack of human control in combat.
+
+Ai NotebookLM
+
+A Vision for “Trustworthy Al for Europe”
+
+The Competitive Advantage:
+Trust enables innovation. It allows citizens to reap the benefits of AI without fear.
+
+The Path Forward:
+1.Promote a human-centric approach.
+2.Engage in the piloting process.
+3. Foster a culture where ethics and robustness work in harmony.
+
+Trust is the bedrock of societies, communities, economies, and sustainable development.
+
+Ai NotebookLM
+
+Al System:
+
+Software (and possibly hardware)
+designed by humans that acts in the
+physical or digital dimension by
+perceiving, interpreting, reasoning, and
+deciding.
+
+Human-Centric Al:
+
+An approach ensuring human values are
+central to development, rooted in
+respect for human dignity and
+fundamental rights.
+
+Key Definitions & Glossary
+
+Robustness:
+
+The ability of a system to operate safely and
+reliably, handling errors or attacks without
+causing unintentional harm.
+
+Auditability:
+
+The ability to assess algorithms, data, and
+design processes (does not necessarily
+imply open-sourcing IP).
+
+Vulnerable Groups: Persons sharing
+
+characteristics of vulnerability (e.g., age,
+disability, minority status) or subject to
+power asymmetry.
+
+Ai NotebookLM
+
