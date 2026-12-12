@@ -130,6 +130,82 @@ st.markdown(
     .deck-label.left { left: 8%; top: 31%; }
     .deck-label.right { right: 8%; top: 31%; text-align: right; }
     .deck-label.bottom { left: 50%; bottom: 8%; transform: translateX(-50%); color: var(--cyber-magenta); }
+    .boot-panel {
+        display: flex;
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        padding: .7rem 1rem;
+        border-top: 1px solid var(--cyber-border);
+        border-bottom: 1px solid var(--cyber-border);
+        background: rgba(0, 240, 255, .025);
+        color: var(--cyber-muted);
+        font: 10px monospace;
+        letter-spacing: .08em;
+        margin-bottom: 1.2rem;
+    }
+    .boot-panel span:before { content: "▸ "; color: var(--cyber-magenta); }
+    .boot-panel .live { color: var(--cyber-cyan); }
+    .command-line {
+        padding: .7rem 1rem;
+        margin: .8rem 0 1.1rem;
+        border-left: 2px solid var(--cyber-magenta);
+        background: rgba(255, 60, 172, .055);
+        color: var(--cyber-magenta);
+        font: 11px monospace;
+        letter-spacing: .08em;
+    }
+    .gauge-label { color: var(--cyber-muted); font: .72rem monospace; letter-spacing: .1em; }
+    .gauge-track {
+        height: 10px;
+        margin: .55rem 0 .25rem;
+        border: 1px solid #24465c;
+        background: #101d2b;
+    }
+    .gauge-fill {
+        height: 100%;
+        background: linear-gradient(90deg, var(--cyber-magenta), var(--cyber-cyan));
+        box-shadow: 0 0 12px var(--cyber-cyan);
+    }
+    .gauge-value { color: var(--cyber-cyan); font: 1.15rem monospace; }
+    .console-title {
+        color: var(--cyber-cyan);
+        font: 1rem monospace;
+        letter-spacing: .12em;
+        text-shadow: 0 0 10px rgba(0, 240, 255, .4);
+        margin-bottom: 1rem;
+    }
+    .console-status {
+        padding: .75rem;
+        border: 1px solid #155c50;
+        border-left: 3px solid #00e6a8;
+        background: rgba(0, 230, 168, .08);
+        color: #00e6a8;
+        font: .78rem monospace;
+        letter-spacing: .07em;
+    }
+    .console-section {
+        color: var(--cyber-muted);
+        font: .68rem monospace;
+        letter-spacing: .14em;
+        margin: .9rem 0 .45rem;
+    }
+    .console-source {
+        padding: .75rem;
+        border: 1px solid var(--cyber-border);
+        border-left: 3px solid var(--cyber-magenta);
+        background: rgba(13, 20, 32, .9);
+        color: var(--cyber-text);
+        font: .78rem monospace;
+        line-height: 1.45;
+    }
+    .console-note {
+        padding: .75rem;
+        border: 1px solid #2a3a55;
+        background: rgba(25, 40, 63, .72);
+        color: var(--cyber-muted);
+        font: .75rem monospace;
+        line-height: 1.45;
+    }
     @keyframes sweep { to { transform: rotate(360deg); } }
     @media (prefers-reduced-motion: reduce) { .radar-sweep { animation: none; } }
     .metric-card {
@@ -219,6 +295,18 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+st.markdown(
+    """
+    <div class="boot-panel">
+        <span class="live">VECTOR CORE INITIALIZED</span>
+        <span class="live">SOURCE TRACE READY</span>
+        <span>SEMANTIC CHANNEL: OPEN</span>
+        <span>GUARDRAIL: CONTEXT ONLY</span>
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
+
 
 @st.cache_data
 def get_embedded_chunks() -> list[dict]:
@@ -260,18 +348,31 @@ st.markdown(
 )
 
 with st.sidebar:
-    st.header("Workspace")
-    st.success("RAG pipeline ready")
-    st.caption("Source document")
-    st.code("Ethics Guidelines for Trustworthy AI", language=None)
-    st.caption(f"{len(embedded_chunks)} embedded chunks · 1 source PDF")
+    st.markdown('<div class="console-title">// CONTROL CONSOLE</div>', unsafe_allow_html=True)
+    st.markdown('<div class="console-status">● RAG PIPELINE READY<br>● TRACE CHANNEL OPEN</div>', unsafe_allow_html=True)
+    st.markdown('<div class="console-section">SOURCE MATRIX</div>', unsafe_allow_html=True)
+    st.markdown(
+        '<div class="console-source">'
+        'ETHICS GUIDELINES FOR<br>TRUSTWORTHY AI<br><br>'
+        f'<span style="color:#00f0ff">{len(embedded_chunks)} CHUNKS</span> · '
+        '<span style="color:#ff3cac">01 PDF NODE</span>'
+        '</div>',
+        unsafe_allow_html=True,
+    )
     st.divider()
-    st.subheader("Retrieval settings")
+    st.markdown('<div class="console-section">RETRIEVAL DEPTH</div>', unsafe_allow_html=True)
     top_k = st.slider("Evidence chunks", min_value=1, max_value=5, value=3)
-    st.caption("Higher values provide more context but may introduce less relevant passages.")
+    st.caption("Increase depth for broader signal capture.")
     st.divider()
-    st.caption("Grounding rule")
-    st.info("Answers are generated only from the retrieved document context.")
+    st.markdown('<div class="console-section">GROUNDING PROTOCOL</div>', unsafe_allow_html=True)
+    st.markdown(
+        '<div class="console-note">'
+        'CONTEXT-ONLY RESPONSE MODE ACTIVE.<br><br>'
+        'Unsupported claims should resolve to: '
+        '<span style="color:#00f0ff">I DON\'T KNOW.</span>'
+        '</div>',
+        unsafe_allow_html=True,
+    )
 
 question = st.text_area(
     "Your question",
@@ -286,10 +387,16 @@ if ask and question.strip():
     with st.spinner("Retrieving evidence and generating an answer..."):
         answer, evidence = rag_query(question.strip(), embedded_chunks, k=top_k)
 
+    st.markdown(
+        f'<div class="command-line">&gt; QUERY RECEIVED · '
+        f'&gt; SEARCHING SEMANTIC FIELD · '
+        f'&gt; {len(evidence)} EVIDENCE PACKETS FOUND</div>',
+        unsafe_allow_html=True,
+    )
     st.divider()
     answer_column, stats_column = st.columns([3, 1])
     with answer_column:
-        st.subheader("Grounded answer")
+        st.subheader("Synthesis output")
         st.write(answer)
     with stats_column:
         best_score = evidence[0]["similarity"] if evidence else 0
@@ -303,8 +410,16 @@ if ask and question.strip():
             f'<div class="metric-value">{len(evidence)} chunks</div></div>',
             unsafe_allow_html=True,
         )
+        signal_percent = max(0, min(100, int(best_score * 100)))
+        st.markdown(
+            f'<div class="gauge-label">RETRIEVAL SIGNAL</div>'
+            f'<div class="gauge-track"><div class="gauge-fill" '
+            f'style="width:{signal_percent}%"></div></div>'
+            f'<div class="gauge-value">{signal_percent}% MATCH</div>',
+            unsafe_allow_html=True,
+        )
 
-    st.subheader("Retrieved evidence")
+    st.subheader("Evidence packets")
     st.caption("The passages below are the source material supplied to the language model.")
     for rank, item in enumerate(evidence, start=1):
         score = item["similarity"]
