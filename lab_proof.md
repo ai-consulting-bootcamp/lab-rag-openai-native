@@ -17,6 +17,7 @@ Implementation:
 - [`rag_openai_native.py`](rag_openai_native.py) — PDF extraction, page-aware chunking, embeddings, cosine-similarity retrieval, and grounded answer generation.
 - [`data/chunk_embeddings.json`](data/chunk_embeddings.json) — 61 chunk records with source metadata and embeddings.
 - [`streamlit_app.py`](streamlit_app.py) — optional interactive HUD interface for querying the indexed document and inspecting evidence.
+- [`requirements.txt`](requirements.txt) — Python dependencies for the pipeline and optional interface.
 
 The source PDF contains 41 pages. The preparation step produced 61 chunks, preserving the source filename and page number for each chunk. Embeddings were generated with `text-embedding-3-small`, producing 1,536-dimensional vectors.
 
@@ -117,6 +118,7 @@ A targeted improvement would be a minimum similarity threshold. For example, if 
 With the required packages installed and `OPENAI_API_KEY` configured locally:
 
 ```bash
+python -m pip install -r requirements.txt
 python rag_openai_native.py
 ```
 
