@@ -1,0 +1,6 @@
+openai
+numpy
+python-dotenv
+pypdf
+tiktoken
+streamlit
