@@ -1,0 +1,457 @@
+EXECUTIVE SUMMARY
+The aim of the Guidelines is to promote Trustworthy AI. Trustworthy AI has three components, which should be
+met throughout the system's entire life cycle: (1) it should be lawful, complying with all applicable laws and
+regulations (2) it should be ethical, ensuring adherence to ethical principles and values and (3) it should be robust,
+both from a technical and social perspective since, even with good intentions, AI systems can cause unintentional
+harm. Each component in itself is necessary but not sufficient for the achievement of Trustworthy AI. Ideally, all
+three components work in harmony and overlap in their operation. If, in practice, tensions arise between these
+components, society should endeavour to align them.
+These Guidelines set out a framework for achieving Trustworthy AI. The framework does not explicitly deal with
+Trustworthy AI’s first component (lawful AI).1 Instead, it aims to offer guidance on the second and third
+components: fostering and securing ethical and robust AI. Addressed to all stakeholders, these Guidelines seek to go
+beyond a list of ethical principles, by providing guidance on how such principles can be operationalised in socio-
+technical systems. Guidance is provided in three layers of abstraction, from the most abstract in Chapter I to the
+most concrete in Chapter III, closing with examples of opportunities and critical concerns raised by AI systems.
+I. Based on an approach founded on fundamental rights, Chapter I identifies the ethical principles and their
+correlated values that must be respected in the development, deployment and use of AI systems.
+Key guidance derived from Chapter I:
+ Develop, deploy and use AI systems in a way that adheres to the ethical principles of: respect for human
+autonomy, prevention of harm, fairness and explicability. Acknowledge and address the potential tensions
+between these principles.
+ Pay particular attention to situations involving more vulnerable groups such as children, persons with
+disabilities and others that have historically been disadvantaged or are at risk of exclusion, and to situations
+which are characterised by asymmetries of power or information, such as between employers and workers,
+or between businesses and consumers.2
+ Acknowledge that, while bringing substantial benefits to individuals and society, AI systems also pose
+certain risks and may have a negative impact, including impacts which may be difficult to anticipate,
+identify or measure (e.g. on democracy, the rule of law and distributive justice, or on the human mind
+itself.) Adopt adequate measures to mitigate these risks when appropriate, and proportionately to the
+magnitude of the risk.
+II. Drawing upon Chapter I, Chapter II provides guidance on how Trustworthy AI can be realised, by listing seven
+requirements that AI systems should meet. Both technical and non-technical methods can be used for their
+implementation.
+Key guidance derived from Chapter II:
+ Ensure that the development, deployment and use of AI systems meets the seven key requirements for
+Trustworthy AI: (1) human agency and oversight, (2) technical robustness and safety, (3) privacy and data
+governance, (4) transparency, (5) diversity, non-discrimination and fairness, (6) environmental and societal
+well-being and (7) accountability.
+ Consider technical and non-technical methods to ensure the implementation of those requirements.
+1 All normative statements in this document aim to reflect guidance towards achieving the second and third component of
+trustworthy AI (ethical and robust AI). These statements are hence not meant to provide legal advice or to offer guidance on
+compliance with applicable laws, though it is acknowledged that many of these statements are to some extent already reflected
+in existing laws. In this regard, see §21 and following.
+2 See articles 24 to 27 of the Charter of Fundamental Rights of the EU (EU Charter), dealing with the rights of the child and the
+elderly, the integration of persons with disabilities and workers’ rights. See also article 38 dealing with consumer protection.
+3
+ Foster research and innovation to help assess AI systems and to further the achievement of the
+requirements; disseminate results and open questions to the wider public, and systematically train a new
+generation of experts in AI ethics.
+ Communicate, in a clear and proactive manner, information to stakeholders about the AI system’s
+capabilities and limitations, enabling realistic expectation setting, and about the manner in which the
+requirements are implemented. Be transparent about the fact that they are dealing with an AI system.
+ Facilitate the traceability and auditability of AI systems, particularly in critical contexts or situations.
+ Involve stakeholders throughout the AI system’s life cycle. Foster training and education so that all
+stakeholders are aware of and trained in Trustworthy AI.
+ Be mindful that there might be fundamental tensions between different principles and requirements.
+Continuously identify, evaluate, document and communicate these trade-offs and their solutions.
+III. Chapter III provides a concrete and non-exhaustive Trustworthy AI assessment list aimed at operationalising
+the key requirements set out in Chapter II. This assessment list will need to be tailored to the specific use case
+of the AI system.3
+Key guidance derived from Chapter III:
+ Adopt a Trustworthy AI assessment list when developing, deploying or using AI systems, and adapt it to the
+specific use case in which the system is being applied.
+ Keep in mind that such an assessment list will never be exhaustive. Ensuring Trustworthy AI is not about
+ticking boxes, but about continuously identifying and implementing requirements, evaluating solutions,
+ensuring improved outcomes throughout the AI system’s lifecycle, and involving stakeholders in this.
+A final section of the document aims to concretise some of the issues touched upon throughout the framework, by
+offering examples of beneficial opportunities that should be pursued, and critical concerns raised by AI systems that
+should be carefully considered.
+While these Guidelines aim to offer guidance for AI applications in general by building a horizontal foundation to
+achieve Trustworthy AI, different situations raise different challenges. It should therefore be explored whether, in
+addition to this horizontal framework, a sectorial approach is needed, given the context-specificity of AI systems.
+These Guidelines do not intend to substitute any form of current or future policymaking or regulation, nor do they
+aim to deter the introduction thereof. They should be seen as a living document to be reviewed and updated over
+time to ensure their continuous relevance as the technology, our social environments, and our knowledge evolve.
+This document is a starting point for the discussion about “Trustworthy AI for Europe”.4
+Beyond Europe, the Guidelines also aim to foster research, reflection and discussion on an ethical framework for AI
+systems at a global level.
+
+A. INTRODUCTION
+In its Communication of 25 April 2018 and 7 December 2018, the European Commission set out its vision for
+artificial intelligence (AI), which supports “ethical, secure and cutting-edge AI made in Europe”.5 Three pillars
+underpin the Commission’s vision: (i) increasing public and private investments in AI to boost its uptake, (ii)
+preparing for socio-economic changes, and (iii) ensuring an appropriate ethical and legal framework to strengthen
+European values.
+To support the implementation of this vision, the Commission established the High-Level Expert Group on Artificial
+Intelligence (AI HLEG), an independent group mandated with the drafting of two deliverables: (1) AI Ethics
+Guidelines and (2) Policy and Investment Recommendations.
+This document contains the AI Ethics Guidelines, which have been revised following further deliberation by our
+Group in light of feedback received from the public consultation on the draft published on 18 December 2018. It
+builds on the work of the European Group on Ethics in Science and New Technologies6 and takes inspiration from
+other similar efforts.7
+Over the past months, the 52 of us met, discussed and interacted, committed to the European motto: united in
+diversity. We believe that AI has the potential to significantly transform society. AI is not an end in itself, but rather
+a promising means to increase human flourishing, thereby enhancing individual and societal well-being and the
+common good, as well as bringing progress and innovation. In particular, AI systems can help to facilitate the
+achievement of the UN’s Sustainable Development Goals, such as promoting gender balance and tackling climate
+change, rationalising our use of natural resources, enhancing our health, mobility and production processes, and
+supporting how we monitor progress against sustainability and social cohesion indicators.
+To do this, AI systems8 need to be human-centric, resting on a commitment to their use in the service of humanity
+and the common good, with the goal of improving human welfare and freedom. While offering great opportunities,
+AI systems also give rise to certain risks that must be handled appropriately and proportionately. We now have an
+important window of opportunity to shape their development. We want to ensure that we can trust the socio-
+technical environments in which they are embedded. We also want producers of AI systems to get a competitive
+advantage by embedding Trustworthy AI in their products and services. This entails seeking to maximise the
+benefits of AI systems while at the same time preventing and minimising their risks.
+In a context of rapid technological change, we believe it is essential that trust remains the bedrock of societies,
+communities, economies and sustainable development. We therefore identify Trustworthy AI as our foundational
+ambition, since human beings and communities will only be able to have confidence in the technology’s
+development and its applications when a clear and comprehensive framework for achieving its trustworthiness is in
+place.
+This is the path that we believe Europe should follow to become the home and leader of cutting-edge and ethical
+technology. It is through Trustworthy AI that we, as European citizens, will seek to reap its benefits in a way that is
+aligned with our foundational values of respect for human rights, democracy and the rule of law.
+Trustworthy AI
+Trustworthiness is a prerequisite for people and societies to develop, deploy and use AI systems. Without AI
+systems – and the human beings behind them – being demonstrably worthy of trust, unwanted consequences may
+ensue and their uptake might be hindered, preventing the realisation of the potentially vast social and economic
+benefits that they can bring. To help Europe realise those benefits, our vision is to ensure and scale Trustworthy AI.
+Trust in the development, deployment and use of AI systems concerns not only the technology’s inherent
+properties, but also the qualities of the socio-technical systems involving AI applications.9 Analogous to questions of
+(loss of) trust in aviation, nuclear power or food safety, it is not simply components of the AI system but the system
+in its overall context that may or may not engender trust. Striving towards Trustworthy AI hence concerns not only
+the trustworthiness of the AI system itself, but requires a holistic and systemic approach, encompassing the
+trustworthiness of all actors and processes that are part of the system’s socio-technical context throughout its
+entire life cycle.
+Trustworthy AI has three components, which should be met throughout the system's entire life cycle:
+1. it should be lawful, complying with all applicable laws and regulations;
+2. it should be ethical, ensuring adherence to ethical principles and values; and
+3. it should be robust, both from a technical and social perspective, since, even with good intentions, AI
+systems can cause unintentional harm.
+Each of these three components is necessary but not sufficient in itself to achieve Trustworthy AI.10 Ideally, all three
+work in harmony and overlap in their operation. In practice, however, there may be tensions between these
+elements (e.g. at times the scope and content of existing law might be out of step with ethical norms). It is our
+individual and collective responsibility as a society to work towards ensuring that all three components help to
+secure Trustworthy AI.11
+A trustworthy approach is key to enabling “responsible competitiveness”, by providing the foundation upon which
+all those affected by AI systems can trust that their design, development and use are lawful, ethical and robust.
+These Guidelines are intended to foster responsible and sustainable AI innovation in Europe. They seek to make
+ethics a core pillar for developing a unique approach to AI, one that aims to benefit, empower and protect both
+individual human flourishing and the common good of society. We believe that this will enable Europe to position
+itself as a global leader in cutting-edge AI worthy of our individual and collective trust. Only by ensuring
+trustworthiness will European individuals fully reap AI systems’ benefits, secure in the knowledge that measures are
+in place to safeguard against their potential risks.
+Just as the use of AI systems does not stop at national borders, neither does their impact. Global solutions are
+therefore required for the global opportunities and challenges that AI systems bring forth. We therefore encourage
+all stakeholders to work towards a global framework for Trustworthy AI, building international consensus while
+promoting and upholding our fundamental rights-based approach.
+Audience and Scope
+These guidelines are addressed to all AI stakeholders designing, developing, deploying, implementing, using or being
+affected by AI, including but not limited to companies, organisations, researchers, public services, government
+agencies, institutions, civil society organisations, individuals, workers and consumers. Stakeholders committed
+towards achieving Trustworthy AI can voluntarily opt to use these Guidelines as a method to operationalise their
+commitment, in particular by using the practical assessment list of Chapter III when developing, deploying or using
+AI systems. This assessment list can also complement – and hence be incorporated in – existing assessment
+processes.
+The Guidelines aim to provide guidance for AI applications in general, building a horizontal foundation to achieve
+Trustworthy AI. However, different situations raise different challenges. AI music recommendation systems do not
+
+raise the same ethical concerns as AI systems proposing critical medical treatments. Likewise, different
+opportunities and challenges arise from AI systems used in the context of business-to-consumer, business-to-
+business, employer-to-employee and public-to-citizen relationships, or more generally, in different sectors or use
+cases. Given the context-specificity of AI systems, the implementation of these Guidelines needs to be adapted to
+the particular AI-application. Moreover, the necessity of an additional sectorial approach, to complement the more
+general horizontal framework proposed in this document, should be explored.
+To gain a better understanding of how this guidance can be implemented at a horizontal level, and of those matters
+that require a sectorial approach, we invite all stakeholders to pilot the Trustworthy AI assessment list (Chapter III)
+that operationalises this framework and to provide us feedback. Based on the feedback gathered through this
+piloting phase, we will revise the assessment list of these Guidelines by early 2020. The piloting phase will be
+launched by the summer of 2019 and last until the end of the year. All interested stakeholders will be able to
+participate by indicating their interest through the European AI Alliance.
+B. A FRAMEWORK FOR TRUSTWORTHY AI
+These Guidelines articulate a framework for achieving Trustworthy AI based on fundamental rights as enshrined in
+the Charter of Fundamental Rights of the European Union (EU Charter), and in relevant international human rights
+law. Below, we briefly touch upon Trustworthy AI’s three components.
+Lawful AI
+AI systems do not operate in a lawless world. A number of legally binding rules at European, national and
+international level already apply or are relevant to the development, deployment and use of AI systems today. Legal
+sources include, but are not limited to: EU primary law (the Treaties of the European Union and its Charter of
+Fundamental Rights), EU secondary law (such as the General Data Protection Regulation, the Product Liability
+Directive, the Regulation on the Free Flow of Non-Personal Data, anti-discrimination Directives, consumer law and
+Safety and Health at Work Directives), the UN Human Rights treaties and the Council of Europe conventions (such as
+the European Convention on Human Rights), and numerous EU Member State laws. Besides horizontally applicable
+rules, various domain-specific rules exist that apply to particular AI applications (such as for instance the Medical
+Device Regulation in the healthcare sector).
+The law provides both positive and negative obligations, which means that it should not only be interpreted with
+reference to what cannot be done, but also with reference to what should be done and what may be done. The law
+not only prohibits certain actions but also enables others. In this regard, it can be noted that the EU Charter contains
+articles on the ‘freedom to conduct a business’ and the ’freedom of the arts and sciences’, alongside articles
+addressing areas that we are more familiar with when looking to ensure AI’s trustworthiness, such as for instance
+data protection and non-discrimination.
+The Guidelines do not explicitly deal with the first component of Trustworthy AI (lawful AI), but instead aim to offer
+guidance on fostering and securing the second and third components (ethical and robust AI). While the two latter
+are to a certain extent often already reflected in existing laws, their full realisation may go beyond existing legal
+obligations.
+Nothing in this document shall be construed or interpreted as providing legal advice or guidance concerning how
+compliance with any applicable existing legal norms and requirements can be achieved. Nothing in this document
+shall create legal rights nor impose legal obligations towards third parties. We however recall that it is the duty of
+any natural or legal person to comply with laws – whether applicable today or adopted in the future according to
+the development of AI. These Guidelines proceed on the assumption that all legal rights and obligations that apply
+to the processes and activities involved in developing, deploying and using AI systems remain mandatory and
+must be duly observed.
+Ethical AI
+Achieving Trustworthy AI requires not only compliance with the law, which is but one of its three components. Laws
+7
+are not always up to speed with technological developments, can at times be out of step with ethical norms or may
+simply not be well suited to addressing certain issues. For AI systems to be trustworthy, they should hence also be
+ethical, ensuring alignment with ethical norms.
+Robust AI
+Even if an ethical purpose is ensured, individuals and society must also be confident that AI systems will not cause
+any unintentional harm. Such systems should perform in a safe, secure and reliable manner, and safeguards should
+be foreseen to prevent any unintended adverse impacts. It is therefore important to ensure that AI systems are
+robust. This is needed both from a technical perspective (ensuring the system’s technical robustness as appropriate
+in a given context, such as the application domain or life cycle phase), and from a social perspective (in due
+consideration of the context and environment in which the system operates).
+Ethical and robust AI are hence closely intertwined and complement each other. The principles put forward in
+Chapter I, and the requirements derived from these principles in Chapter II, address both components.
+The framework
+The Guidance in this document is provided in three chapters, from most abstract in Chapter I to most concrete in
+Chapter III:
+ Chapter I – Foundations of Trustworthy AI: sets out the foundations of Trustworthy AI by laying out its
+fundamental-rights12 based approach. It identifies and describes the ethical principles that must be
+adhered to in order to ensure ethical and robust AI.
+ Chapter II – Realising Trustworthy AI: translates these ethical principles into seven key requirements that
+AI systems should implement and meet throughout their entire life cycle. In addition, it offers both
+technical and non-technical methods that can be used for their implementation.
+ Chapter III – Assessing Trustworthy AI: sets out a concrete and non-exhaustive Trustworthy AI assessment
+list to operationalise the requirements of Chapter II, offering AI practitioners practical guidance. This
+assessment should be tailored to the particular system's application.
+The document’s final section lists examples of beneficial opportunities and critical concerns raised by AI systems,
+which should serve to stimulate further debate.
+
+I. Chapter I: Foundations of Trustworthy AI
+This Chapter sets out the foundations of Trustworthy AI, grounded in fundamental rights and reflected by four
+ethical principles that should be adhered to in order to ensure ethical and robust AI. It draws heavily on the field of
+ethics.
+AI ethics is a sub-field of applied ethics, focusing on the ethical issues raised by the development, deployment and
+use of AI. Its central concern is to identify how AI can advance or raise concerns to the good life of individuals,
+whether in terms of quality of life, or human autonomy and freedom necessary for a democratic society.
+Ethical reflection on AI technology can serve multiple purposes. First, it can stimulate reflection on the need to
+protect individuals and groups at the most basic level. Second, it can stimulate new kinds of innovations that seek to
+foster ethical values, such as those helping to achieve the UN Sustainable Development Goals13, which are firmly
+embedded in the forthcoming EU Agenda 2030.14 While this document mostly concerns itself with the first purpose
+mentioned, the importance that ethics could have in the second should not be underestimated. Trustworthy AI can
+improve individual flourishing and collective wellbeing by generating prosperity, value creation and wealth
+maximization. It can contribute to achieving a fair society, by helping to increase citizens’ health and well-being in
+ways that foster equality in the distribution of economic, social and political opportunity.
+It is therefore imperative that we understand how to best support AI development, deployment and use to ensure
+that everyone can thrive in an AI-based world, and to build a better future while at the same time being globally
+competitive. As with any powerful technology, the use of AI systems in our society raises several ethical challenges,
+for instance relating to their impact on people and society, decision-making capabilities and safety. If we are
+increasingly going to use the assistance of or delegate decisions to AI systems, we need to make sure these systems
+are fair in their impact on people’s lives, that they are in line with values that should not be compromised and able
+to act accordingly, and that suitable accountability processes can ensure this.
+Europe needs to define what normative vision of an AI-immersed future it wants to realise, and understand which
+notion of AI should be studied, developed, deployed and used in Europe to achieve this vision. With this document,
+we intend to contribute to this effort by introducing the notion of Trustworthy AI, which we believe is the right way
+to build a future with AI. A future where democracy, the rule of law and fundamental rights underpin AI systems and
+where such systems continuously improve and defend democratic culture will also enable an environment where
+innovation and responsible competitiveness can thrive.
+A domain-specific ethics code – however consistent, developed and fine-grained future versions of it may be – can
+never function as a substitute for ethical reasoning itself, which must always remain sensitive to contextual details
+that cannot be captured in general Guidelines. Beyond developing a set of rules, ensuring Trustworthy AI requires us
+to build and maintain an ethical culture and mind-set through public debate, education and practical learning.
+1. Fundamental rights as moral and legal entitlements
+We believe in an approach to AI ethics based on the fundamental rights enshrined in the EU Treaties,15 the EU
+Charter and international human rights law.16 Respect for fundamental rights, within a framework of democracy and
+the rule of law, provides the most promising foundations for identifying abstract ethical principles and values, which
+can be operationalised in the context of AI.
+The EU Treaties and the EU Charter prescribe a series of fundamental rights that EU member states and EU
+institutions are legally obliged to respect when implementing EU law. These rights are described in the EU Charte
+
+by reference to dignity, freedoms, equality and solidarity, citizens’ rights and justice. The common foundation that
+unites these rights can be understood as rooted in respect for human dignity – thereby reflecting what we describe
+as a “human-centric approach” in which the human being enjoys a unique and inalienable moral status of primacy in
+the civil, political, economic and social fields.17
+While the rights set out in the EU Charter are legally binding,18 it is important to recognise that fundamental rights
+do not provide comprehensive legal protection in every case. For the EU Charter, for instance, it is important to
+underline that its field of application is limited to areas of EU law. International human rights law and in particular
+the European Convention on Human Rights are legally binding on EU Member States, including in areas that fall
+outside the scope of EU law. At the same time, fundamental rights are also bestowed on individuals and (to a
+certain degree) groups by virtue of their moral status as human beings, independently of their legal force.
+Understood as legally enforceable rights, fundamental rights therefore fall under the first component of
+Trustworthy AI (lawful AI), which safeguards compliance with the law. Understood as the rights of everyone, rooted
+in the inherent moral status of human beings, they also underpin the second component of Trustworthy AI (ethical
+AI), dealing with ethical norms that are not necessarily legally binding yet crucial to ensure trustworthiness. Since
+this document does not aim to offer guidance on the former component, for the purpose of these non-binding
+guidelines, references to fundamental rights reflect the latter component.
+2. From fundamental rights to ethical principles
+2.1 Fundamental rights as a basis for Trustworthy AI
+Among the comprehensive set of indivisible rights set out in international human rights law, the EU Treaties and the
+EU Charter, the below families of fundamental rights are particularly apt to cover AI systems. Many of these rights
+are, in specified circumstances, legally enforceable in the EU so that compliance with their terms is legally
+obligatory. But even after compliance with legally enforceable fundamental rights has been achieved, ethical
+reflection can help us understand how the development, deployment and use of AI systems may implicate
+fundamental rights and their underlying values, and can help provide more fine-grained guidance when seeking to
+identify what we should do rather than what we (currently) can do with technology.
+Respect for human dignity. Human dignity encompasses the idea that every human being possesses an “intrinsic
+worth”, which should never be diminished, compromised or repressed by others – nor by new technologies like AI
+systems.19 In this context, respect for human dignity entails that all people are treated with respect due to them as
+moral subjects, rather than merely as objects to be sifted, sorted, scored, herded, conditioned or manipulated. AI
+systems should hence be developed in a manner that respects, serves and protects humans’ physical and mental
+integrity, personal and cultural sense of identity, and satisfaction of their essential needs.20
+Freedom of the individual. Human beings should remain free to make life decisions for themselves. This entails
+freedom from sovereign intrusion, but also requires intervention from government and non-governmental
+organisations to ensure that individuals or people at risk of exclusion have equal access to AI’s benefits and
+opportunities. In an AI context, freedom of the individual for instance requires mitigation of (in)direct illegitimate
+coercion, threats to mental autonomy and mental health, unjustified surveillance, deception and unfair
+manipulation. In fact, freedom of the individual means a commitment to enabling individuals to wield even higher
+control over their lives, including (among other rights) protection of the freedom to conduct a business, the
+freedom of the arts and science, freedom of expression, the right to private life and privacy, and freedom of
+assembly and association.
+Respect for democracy, justice and the rule of law. All governmental power in constitutional democracies must be
+legally authorised and limited by law. AI systems should serve to maintain and foster democratic processes and
+respect the plurality of values and life choices of individuals. AI systems must not undermine democratic processes,
+human deliberation or democratic voting systems. AI systems must also embed a commitment to ensure that they
+do not operate in ways that undermine the foundational commitments upon which the rule of law is founded,
+mandatory laws and regulation, and to ensure due process and equality before the law.
+Equality, non-discrimination and solidarity - including the rights of persons at risk of exclusion. Equal respect for the
+moral worth and dignity of all human beings must be ensured. This goes beyond non-discrimination, which tolerates
+the drawing of distinctions between dissimilar situations based on objective justifications. In an AI context, equality
+entails that the system’s operations cannot generate unfairly biased outputs (e.g. the data used to train AI systems
+should be as inclusive as possible, representing different population groups). This also requires adequate respect for
+potentially vulnerable persons and groups,21 such as workers, women, persons with disabilities, ethnic minorities,
+children, consumers or others at risk of exclusion.
+Citizens’ rights. Citizens benefit from a wide array of rights, including the right to vote, the right to good
+administration or access to public documents, and the right to petition the administration. AI systems offer
+substantial potential to improve the scale and efficiency of government in the provision of public goods and services
+to society. At the same time, citizens’ rights could also be negatively impacted by AI systems and should be
+safeguarded. When the term “citizens’ rights” is used here, this is not to deny or neglect the rights of third-country
+nationals and irregular (or illegal) persons in the EU who also have rights under international law, and – therefore –
+in the area of AI systems.
+2.2 Ethical Principles in the Context of AI Systems22
+Many public, private, and civil organizations have drawn inspiration from fundamental rights to produce ethical
+frameworks for AI systems.23 In the EU, the European Group on Ethics in Science and New Technologies (“EGE”)
+proposed a set of 9 basic principles, based on the fundamental values laid down in the EU Treaties and Charter.24
+We build further on this work, recognising most of the principles hitherto propounded by various groups, while
+clarifying the ends that all principles seek to nurture and support. These ethical principles can inspire new and
+specific regulatory instruments, can help interpreting fundamental rights as our socio-technical environment
+evolves over time, and can guide the rationale for AI systems’ development, deployment and use – adapting
+dynamically as society itself evolves.
+AI systems should improve individual and collective wellbeing. This section lists four ethical principles, rooted in
+fundamental rights, which must be respected in order to ensure that AI systems are developed, deployed and used
+in a trustworthy manner. They are specified as ethical imperatives, such that AI practitioners should always strive to
+adhere to them. Without imposing a hierarchy, we list the principles here below in manner that mirrors the order of
+appearance of the fundamental rights upon which they are based in the EU Charter.
+
+These are the principles of:
+(i) Respect for human autonomy
+(ii) Prevention of harm
+(iii) Fairness
+(iv) Explicability
+Many of these are to a large extent already reflected in existing legal requirements for which mandatory compliance
+is required and hence also fall within the scope of lawful AI, which is Trustworthy AI’s first component.26 Yet, as set
+out above, while many legal obligations reflect ethical principles, adherence to ethical principles goes beyond formal
+compliance with existing laws.27
+ The principle of respect for human autonomy
+The fundamental rights upon which the EU is founded are directed towards ensuring respect for the freedom and
+autonomy of human beings. Humans interacting with AI systems must be able to keep full and effective self-
+determination over themselves, and be able to partake in the democratic process. AI systems should not
+unjustifiably subordinate, coerce, deceive, manipulate, condition or herd humans. Instead, they should be designed
+to augment, complement and empower human cognitive, social and cultural skills. The allocation of functions
+between humans and AI systems should follow human-centric design principles and leave meaningful opportunity
+for human choice. This means securing human oversight28 over work processes in AI systems. AI systems may also
+fundamentally change the work sphere. It should support humans in the working environment, and aim for the
+creation of meaningful work.
+ The principle of prevention of harm
+AI systems should neither cause nor exacerbate harm29 or otherwise adversely affect human beings.30 This entails
+the protection of human dignity as well as mental and physical integrity. AI systems and the environments in which
+they operate must be safe and secure. They must be technically robust and it should be ensured that they are not
+open to malicious use. Vulnerable persons should receive greater attention and be included in the development,
+deployment and use of AI systems. Particular attention must also be paid to situations where AI systems can cause
+or exacerbate adverse impacts due to asymmetries of power or information, such as between employers and
+employees, businesses and consumers or governments and citizens. Preventing harm also entails consideration of
+the natural environment and all living beings.
+ The principle of fairness
+The development, deployment and use of AI systems must be fair. While we acknowledge that there are many
+different interpretations of fairness, we believe that fairness has both a substantive and a procedural dimension.
+The substantive dimension implies a commitment to: ensuring equal and just distribution of both benefits and costs,
+and ensuring that individuals and groups are free from unfair bias, discrimination and stigmatisation. If unfair biases
+can be avoided, AI systems could even increase societal fairness. Equal opportunity in terms of access to education,
+goods, services and technology should also be fostered. Moreover, the use of AI systems should never lead to
+people being deceived or unjustifiably impaired in their freedom of choice. Additionally, fairness implies that AI
+practitioners should respect the principle of proportionality between means and ends, and consider carefully how to
+balance competing interests and objectives.31 The procedural dimension of fairness entails the ability to contest and
+seek effective redress against decisions made by AI systems and by the humans operating them.32 In order to do so,
+the entity accountable for the decision must be identifiable, and the decision-making processes should be
+explicable.
+ The principle of explicability
+Explicability is crucial for building and maintaining users’ trust in AI systems. This means that processes need to be
+transparent, the capabilities and purpose of AI systems openly communicated, and decisions – to the extent
+possible – explainable to those directly and indirectly affected. Without such information, a decision cannot be duly
+contested. An explanation as to why a model has generated a particular output or decision (and what combination
+of input factors contributed to that) is not always possible. These cases are referred to as ‘black box’ algorithms and
+require special attention. In those circumstances, other explicability measures (e.g. traceability, auditability and
+transparent communication on system capabilities) may be required, provided that the system as a whole respects
+fundamental rights. The degree to which explicability is needed is highly dependent on the context and the severity
+of the consequences if that output is erroneous or otherwise inaccurate.33
+2.3 Tensions between the principles
+Tensions may arise between the above principles, for which there is no fixed solution. In line with the EU
+fundamental commitment to democratic engagement, due process and open political participation, methods of
+accountable deliberation to deal with such tensions should be established. For instance, in various application
+domains, the principle of prevention of harm and the principle of human autonomy may be in conflict. Consider as
+an example the use of AI systems for ‘predictive policing’, which may help to reduce crime, but in ways that entail
+surveillance activities that impinge on individual liberty and privacy. Furthermore, AI systems’ overall benefits
+should substantially exceed the foreseeable individual risks. While the above principles certainly offer guidance
+towards solutions, they remain abstract ethical prescriptions. AI practitioners can hence not be expected to find the
+right solution based on the principles above, yet they should approach ethical dilemmas and trade-offs via
+reasoned, evidence-based reflection rather than intuition or random discretion.
+There may be situations, however, where no ethically acceptable trade-offs can be identified. Certain fundamental
+rights and correlated principles are absolute and cannot be subject to a balancing exercise (e.g. human dignity).
+Key guidance derived from Chapter I:
+ Develop, deploy and use AI systems in a way that adheres to the ethical principles of: respect for human
+autonomy, prevention of harm, fairness and explicability. Acknowledge and address the potential tensions
+between these principles.
+ Pay particular attention to situations involving more vulnerable groups such as children, persons with
+disabilities and others that have historically been disadvantaged or are at risk of exclusion, and to situations
+which are characterised by asymmetries of power or information, such as between employers and workers, or
+between businesses and consumers.
+
+ Acknowledge that, while bringing substantial benefits to individuals and society, AI systems also pose certain
+risks and may have a negative impact, including impacts which may be difficult to anticipate, identify or
+measure (e.g. on democracy, the rule of law and distributive justice, or on the human mind itself.) Adopt
+adequate measures to mitigate these risks when appropriate, and proportionately to the magnitude of the risk.
+II. Chapter II: Realising Trustworthy AI
+This Chapter offers guidance on the implementation and realisation of Trustworthy AI, via a list of seven
+requirements that should be met, building on the principles outlined in Chapter I. In addition, available technical
+and non-technical methods are introduced for the implementation of these requirements throughout the AI
+system’s life cycle.
+1. Requirements of Trustworthy AI
+The principles outlined in Chapter I must be translated into concrete requirements to achieve Trustworthy AI. These
+requirements are applicable to different stakeholders partaking in AI systems’ life cycle: developers, deployers and
+end-users, as well as the broader society. By developers, we refer to those who research, design and/or develop AI
+systems. By deployers, we refer to public or private organisations that use AI systems within their business
+processes and to offer products and services to others. End-users are those engaging with the AI system, directly or
+indirectly. Finally, the broader society encompasses all others that are directly or indirectly affected by AI systems.
+Different groups of stakeholders have different roles to play in ensuring that the requirements are met:
+a. Developers should implement and apply the requirements to design and development processes;
+b. Deployers should ensure that the systems they use and the products and services they offer meet the
+requirements;
+c. End-users and the broader society should be informed about these requirements and able to request that
+they are upheld.
+The below list of requirements is non-exhaustive.35 It includes systemic, individual and societal aspects:
+1 Human agency and oversight
+Including fundamental rights, human agency and human oversight
+2 Technical robustness and safety
+Including resilience to attack and security, fall back plan and general safety, accuracy, reliability and
+reproducibility
+3 Privacy and data governance
+Including respect for privacy, quality and integrity of data, and access to data
+4 Transparency
+Including traceability, explainability and communication
+5 Diversity, non-discrimination and fairness
+Including the avoidance of unfair bias, accessibility and universal design, and stakeholder participation
+6 Societal and environmental wellbeing
+Including sustainability and environmental friendliness, social impact, society and democracy
+7 Accountability
+Including auditability, minimisation and reporting of negative impact, trade-offs and redress.
